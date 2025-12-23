@@ -58,6 +58,10 @@ async fn main() {
             origin: vec2(100.0, screen_height() - 50.0),
             rest_length: 200.0,
         },
+        Spring {
+            origin: vec2(200.0, screen_height() - 50.0),
+            rest_length: 200.0,
+        },
     ];
 
     let mut body = Body {
